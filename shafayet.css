@@ -1060,3 +1060,26 @@ body:not(.light-mode) .moon-icon { display: none; }
   max-width: 1200px;
   margin: 0 auto;
 }
+/* Scroll Reveal Up FX */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Character Animation Wrappers */
+.char-wrap {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.char {
+  display: inline-block;
+  transform: translateY(100%);
+}
